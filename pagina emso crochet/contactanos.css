@@ -1,0 +1,151 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f3ef;
+  color: #3d2b1f;
+  margin: 0;
+  padding: 0;
+}
+
+/* Encabezado */
+.encabezado-contacto {
+  text-align: center;
+  background-color: #e4c9b8;
+  padding: 50px 20px;
+  border-bottom: 5px solid #d3b7a1;
+}
+
+.encabezado-contacto h1 {
+  font-size: 2.5rem;
+  color: #3d1f0f;
+}
+
+.encabezado-contacto p {
+  font-size: 1.1rem;
+  color: #4b2a16;
+  margin-top: 10px;
+}
+
+/* Formulario */
+.formulario-contacto {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff8f0;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border: 2px solid #d3b59c;
+}
+
+.formulario-contacto h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #6a3f26;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #4b2a16;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 2px solid #c8a98e;
+  border-radius: 10px;
+  font-size: 1rem;
+  background-color: #fffaf5;
+  font-family: inherit;
+  color: #3d2b1f;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #8b5e3c;
+  background-color: #fff5eb;
+}
+
+button {
+  display: block;
+  width: 100%;
+  background-color: #a06b43;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #8b5e3c;
+}
+
+/* Información de contacto */
+.info-contacto {
+  text-align: center;
+  margin: 50px auto;
+  background: #e9d5c7;
+  padding: 30px;
+  border-radius: 16px;
+  width: 80%;
+  border: 2px solid #c19a6b;
+}
+
+.info-contacto h2 {
+  color: #5a3921;
+}
+
+.info-contacto ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.info-contacto li {
+  margin: 10px 0;
+  font-size: 1rem;
+}
+
+.info-contacto a {
+  color: #7a4b2a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.info-contacto a:hover {
+  text-decoration: underline;
+}
+
+/* Pie de página */
+.agradecimiento {
+  text-align: center;
+  background-color: #c6a188;
+  color: #3a1e0d;
+  padding: 20px;
+  font-size: 1rem;
+  border-top: 3px solid #8b5e3c;
+}
+.contacto-directo {
+  background-color: #f2e3d5;
+  border-left: 5px solid #8b5e3c;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.contacto-directo p {
+  color: #4b2a16;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.contacto-directo strong {
+  color: #8b5e3c;
+  font-weight: 700;
+}

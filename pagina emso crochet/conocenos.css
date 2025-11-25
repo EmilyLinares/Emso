@@ -1,0 +1,178 @@
+/* --- Estilos generales --- */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fffdf9;
+  color: #333;
+}
+
+/* --- Encabezado --- */
+.header {
+  background-color: #b17d58;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  color: white;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 50px;
+  width: auto;
+  border-radius: 50%;
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.menu a:hover {
+  color: #f2d3b5;
+}
+/* SECCIÓN CONÓCENOS */
+.conocenos {
+  background-color: #f9f4f1;
+  color: #4c3b32;
+  padding: 60px 10%;
+  line-height: 1.6;
+  font-family: "Poppins", sans-serif;
+}
+
+.conocenos h2 {
+  text-align: center;
+  font-size: 2.2em;
+  color: #6c4f3d;
+  margin-bottom: 30px;
+}
+
+.conocenos h3 {
+  color: #7e5a4b;
+  margin-top: 40px;
+}
+
+.historia p {
+  font-size: 1.1em;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Misión y visión */
+.mision-vision {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.mision, .vision {
+  flex: 1;
+  min-width: 300px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Podcast */
+.podcast {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.podcast audio {
+  margin-top: 10px;
+  width: 70%;
+  border-radius: 12px;
+}
+
+.enlace {
+  display: inline-block;
+  margin-top: 10px;
+  color: #6a4a86;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Integrantes */
+.integrantes .cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 270px;
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 15px;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card h4 {
+  margin-top: 10px;
+  color: #6a4a86;
+}
+
+/* Podría ser de tu interés */
+.interes {
+  margin-top: 50px;
+}
+
+.interes ul {
+  list-style: none;
+  padding: 0;
+}
+
+.interes li {
+  background: #fff;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.3s;
+}
+
+.interes li:hover {
+  background-color: #e8dff1;
+}
+
+.interes a {
+  text-decoration: none;
+  color: #6c4f3d;
+  font-weight: 500;
+}
